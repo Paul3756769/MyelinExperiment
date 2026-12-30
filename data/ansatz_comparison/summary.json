@@ -1,0 +1,528 @@
+{
+  "profile": "local_test",
+  "primary_frozen_ansatz": "bilayer_resolved",
+  "secondary_crossval_ansatz": "homogenized_sheath_mc",
+  "tertiary_reference_ansatz": "markov_effective_medium",
+  "bilayer_diffusion_materially_affected": true,
+  "rationale": "Ansatz 1 (bilayer_resolved) resolves every lipid-water bilayer via exact Gillespie shell hopping with zero tunneling and comparable runtime to the homogenized sheath Monte Carlo model. Freezing bilayer_resolved as primary maximizes physical fidelity; homogenized_sheath_mc is retained for cross-ansatz robustness gating and markov_effective_medium quantifies the spatial-diffusion-free baseline.",
+  "peak_rss_mb": 347.1640625,
+  "matrix": [
+    {
+      "ansatz": "bilayer_resolved",
+      "mean_diffusion_time_s": 10.293603111166703,
+      "max_python_alloc_mb": 8.845608711242676,
+      "mean_fid_rel_l2_vs_bilayer": 0.0,
+      "max_fid_rel_l2_vs_bilayer": 0.0,
+      "mean_spec_rel_l2_vs_bilayer": 0.0,
+      "max_spec_rel_l2_vs_bilayer": 0.0,
+      "mean_r2star_diff_s_inv": 0.0,
+      "max_contrast_diff_vs_bilayer": 0.0,
+      "mean_contrast_diff_vs_bilayer": 0.0,
+      "multi_shell_jumps": 0,
+      "contrast_90deg": {
+        "zero_prep_90": {
+          "thin": 0.21009713284604598,
+          "swollen": 0.11347598120782419
+        },
+        "ihmt_cos_fid": {
+          "thin": 0.2521897276080348,
+          "swollen": 0.10702486281891302
+        },
+        "sdpi_mw_select": {
+          "thin": 0.219791837797691,
+          "swollen": 0.11669539712346069
+        }
+      }
+    },
+    {
+      "ansatz": "homogenized_sheath_mc",
+      "mean_diffusion_time_s": 15.546533690666669,
+      "max_python_alloc_mb": 24.045268058776855,
+      "mean_fid_rel_l2_vs_bilayer": 0.017301178925588623,
+      "max_fid_rel_l2_vs_bilayer": 0.02542282026541023,
+      "mean_spec_rel_l2_vs_bilayer": 0.017393301316301006,
+      "max_spec_rel_l2_vs_bilayer": 0.025560970965877127,
+      "mean_r2star_diff_s_inv": 0.4152015973530838,
+      "max_contrast_diff_vs_bilayer": 0.00566946238120794,
+      "mean_contrast_diff_vs_bilayer": 0.003529257459605934,
+      "multi_shell_jumps": 0,
+      "contrast_90deg": {
+        "zero_prep_90": {
+          "thin": 0.20748892069639538,
+          "swollen": 0.11560287441006026
+        },
+        "ihmt_cos_fid": {
+          "thin": 0.24739573938519382,
+          "swollen": 0.10958864797950221
+        },
+        "sdpi_mw_select": {
+          "thin": 0.21412237541648305,
+          "swollen": 0.1126326510358972
+        }
+      }
+    },
+    {
+      "ansatz": "markov_effective_medium",
+      "mean_diffusion_time_s": 0.5879576013333386,
+      "max_python_alloc_mb": 12.400256156921387,
+      "mean_fid_rel_l2_vs_bilayer": 0.12376704605621781,
+      "max_fid_rel_l2_vs_bilayer": 0.30354252403657606,
+      "mean_spec_rel_l2_vs_bilayer": 0.1244686401663479,
+      "max_spec_rel_l2_vs_bilayer": 0.3053983685485137,
+      "mean_r2star_diff_s_inv": 5.230427917487366,
+      "max_contrast_diff_vs_bilayer": 0.2337981487535416,
+      "mean_contrast_diff_vs_bilayer": 0.09509745616973075,
+      "multi_shell_jumps": 0,
+      "contrast_90deg": {
+        "zero_prep_90": {
+          "thin": 0.4438952815995876,
+          "swollen": 0.1836098915723215
+        },
+        "ihmt_cos_fid": {
+          "thin": 0.4704351819214983,
+          "swollen": 0.1793698083109408
+        },
+        "sdpi_mw_select": {
+          "thin": 0.44524955427912566,
+          "swollen": 0.17866248949386013
+        }
+      }
+    }
+  ],
+  "per_run_timings": [
+    {
+      "ansatz": "bilayer_resolved",
+      "theta_deg": 90.0,
+      "scenario": "healthy",
+      "diffusion_time_s": 10.641660426000044,
+      "peak_python_alloc_mb": 8.845608711242676,
+      "bilayer_crossings": 87678,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "bilayer_resolved",
+      "theta_deg": 90.0,
+      "scenario": "demyelinated_thin",
+      "diffusion_time_s": 10.033023188000016,
+      "peak_python_alloc_mb": 8.518115997314453,
+      "bilayer_crossings": 24824,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "bilayer_resolved",
+      "theta_deg": 90.0,
+      "scenario": "demyelinated_swollen",
+      "diffusion_time_s": 10.055471241000077,
+      "peak_python_alloc_mb": 8.513886451721191,
+      "bilayer_crossings": 70981,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "bilayer_resolved",
+      "theta_deg": 45.0,
+      "scenario": "healthy",
+      "diffusion_time_s": 10.587928030000057,
+      "peak_python_alloc_mb": 8.524477005004883,
+      "bilayer_crossings": 87678,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "bilayer_resolved",
+      "theta_deg": 45.0,
+      "scenario": "demyelinated_thin",
+      "diffusion_time_s": 10.356203626000024,
+      "peak_python_alloc_mb": 8.513364791870117,
+      "bilayer_crossings": 24824,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "bilayer_resolved",
+      "theta_deg": 45.0,
+      "scenario": "demyelinated_swollen",
+      "diffusion_time_s": 10.087332156000002,
+      "peak_python_alloc_mb": 8.517945289611816,
+      "bilayer_crossings": 70981,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "homogenized_sheath_mc",
+      "theta_deg": 90.0,
+      "scenario": "healthy",
+      "diffusion_time_s": 28.149995884999953,
+      "peak_python_alloc_mb": 24.045268058776855,
+      "bilayer_crossings": 2248,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "homogenized_sheath_mc",
+      "theta_deg": 90.0,
+      "scenario": "demyelinated_thin",
+      "diffusion_time_s": 12.507145923000053,
+      "peak_python_alloc_mb": 8.517817497253418,
+      "bilayer_crossings": 1820,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "homogenized_sheath_mc",
+      "theta_deg": 90.0,
+      "scenario": "demyelinated_swollen",
+      "diffusion_time_s": 13.456862219999948,
+      "peak_python_alloc_mb": 8.518255233764648,
+      "bilayer_crossings": 3928,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "homogenized_sheath_mc",
+      "theta_deg": 45.0,
+      "scenario": "healthy",
+      "diffusion_time_s": 12.946809174000009,
+      "peak_python_alloc_mb": 8.524857521057129,
+      "bilayer_crossings": 2248,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "homogenized_sheath_mc",
+      "theta_deg": 45.0,
+      "scenario": "demyelinated_thin",
+      "diffusion_time_s": 12.73216946499997,
+      "peak_python_alloc_mb": 8.513534545898438,
+      "bilayer_crossings": 1820,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "homogenized_sheath_mc",
+      "theta_deg": 45.0,
+      "scenario": "demyelinated_swollen",
+      "diffusion_time_s": 13.486219477000077,
+      "peak_python_alloc_mb": 8.518135070800781,
+      "bilayer_crossings": 3928,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "markov_effective_medium",
+      "theta_deg": 90.0,
+      "scenario": "healthy",
+      "diffusion_time_s": 2.5014610329999414,
+      "peak_python_alloc_mb": 12.400256156921387,
+      "bilayer_crossings": 295,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "markov_effective_medium",
+      "theta_deg": 90.0,
+      "scenario": "demyelinated_thin",
+      "diffusion_time_s": 0.2115415009998287,
+      "peak_python_alloc_mb": 8.834518432617188,
+      "bilayer_crossings": 783,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "markov_effective_medium",
+      "theta_deg": 90.0,
+      "scenario": "demyelinated_swollen",
+      "diffusion_time_s": 0.1804609769999388,
+      "peak_python_alloc_mb": 8.834246635437012,
+      "bilayer_crossings": 360,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "markov_effective_medium",
+      "theta_deg": 45.0,
+      "scenario": "healthy",
+      "diffusion_time_s": 0.1781776970001374,
+      "peak_python_alloc_mb": 8.842893600463867,
+      "bilayer_crossings": 295,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "markov_effective_medium",
+      "theta_deg": 45.0,
+      "scenario": "demyelinated_thin",
+      "diffusion_time_s": 0.24470224100014093,
+      "peak_python_alloc_mb": 8.843147277832031,
+      "bilayer_crossings": 783,
+      "multi_shell_jumps": 0
+    },
+    {
+      "ansatz": "markov_effective_medium",
+      "theta_deg": 45.0,
+      "scenario": "demyelinated_swollen",
+      "diffusion_time_s": 0.21140215900004478,
+      "peak_python_alloc_mb": 8.834172248840332,
+      "bilayer_crossings": 360,
+      "multi_shell_jumps": 0
+    }
+  ],
+  "per_scenario_metrics": {
+    "bilayer_resolved": {
+      "th90": {
+        "healthy": {
+          "zero_prep_90": {
+            "r2star_s_inv": 32.171884797639485,
+            "mw_mean_freq_hz": 5.188070117952362
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 31.71740549499747,
+            "mw_mean_freq_hz": 4.273900526320368
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 31.045803531180244,
+            "mw_mean_freq_hz": 0.906252396679531
+          }
+        },
+        "demyelinated_thin": {
+          "zero_prep_90": {
+            "r2star_s_inv": 22.967532092994354,
+            "mw_mean_freq_hz": 2.8433839442402085
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 22.964232367821484,
+            "mw_mean_freq_hz": 2.6758460419606407
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 22.81895661942011,
+            "mw_mean_freq_hz": 0.7175175403138925
+          }
+        },
+        "demyelinated_swollen": {
+          "zero_prep_90": {
+            "r2star_s_inv": 34.38591100012676,
+            "mw_mean_freq_hz": 19.05056658274515
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 33.68931705747558,
+            "mw_mean_freq_hz": 15.803933317746303
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 29.29638065885972,
+            "mw_mean_freq_hz": 2.5383817827463804
+          }
+        }
+      },
+      "th45": {
+        "healthy": {
+          "zero_prep_90": {
+            "r2star_s_inv": 26.226167056456884,
+            "mw_mean_freq_hz": 6.6973676433203195
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 25.83467473478154,
+            "mw_mean_freq_hz": 5.483486251326182
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 25.177655385164286,
+            "mw_mean_freq_hz": 1.2310906754961668
+          }
+        },
+        "demyelinated_thin": {
+          "zero_prep_90": {
+            "r2star_s_inv": 22.07489292506496,
+            "mw_mean_freq_hz": 3.076622324495554
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 22.071280470842154,
+            "mw_mean_freq_hz": 2.8931473843689504
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 21.955016921854387,
+            "mw_mean_freq_hz": 0.7754388893225745
+          }
+        },
+        "demyelinated_swollen": {
+          "zero_prep_90": {
+            "r2star_s_inv": 28.338503999864542,
+            "mw_mean_freq_hz": 22.713055446500483
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 27.847935394028443,
+            "mw_mean_freq_hz": 18.816021099068273
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 24.820602625959946,
+            "mw_mean_freq_hz": 3.154198935732065
+          }
+        }
+      }
+    },
+    "homogenized_sheath_mc": {
+      "th90": {
+        "healthy": {
+          "zero_prep_90": {
+            "r2star_s_inv": 31.56567883984896,
+            "mw_mean_freq_hz": 4.592236538701981
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 31.12416936462202,
+            "mw_mean_freq_hz": 3.59771841891492
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 30.117385013558607,
+            "mw_mean_freq_hz": 0.5507422595809432
+          }
+        },
+        "demyelinated_thin": {
+          "zero_prep_90": {
+            "r2star_s_inv": 22.9582776377395,
+            "mw_mean_freq_hz": 2.246795448557911
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 22.93225242325041,
+            "mw_mean_freq_hz": 2.100417349021796
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 22.756487805072155,
+            "mw_mean_freq_hz": 0.5217523330576356
+          }
+        },
+        "demyelinated_swollen": {
+          "zero_prep_90": {
+            "r2star_s_inv": 35.03012660372649,
+            "mw_mean_freq_hz": 18.748304758510375
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 34.10001458875411,
+            "mw_mean_freq_hz": 15.170007956245083
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 28.823625842711433,
+            "mw_mean_freq_hz": 1.9834122630206408
+          }
+        }
+      },
+      "th45": {
+        "healthy": {
+          "zero_prep_90": {
+            "r2star_s_inv": 25.603853766921276,
+            "mw_mean_freq_hz": 5.75512531112177
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 25.17596996324218,
+            "mw_mean_freq_hz": 4.512959445054401
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 24.13663789065638,
+            "mw_mean_freq_hz": 0.7700362749033223
+          }
+        },
+        "demyelinated_thin": {
+          "zero_prep_90": {
+            "r2star_s_inv": 21.951599267688064,
+            "mw_mean_freq_hz": 2.5713507195203906
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 21.927705291688085,
+            "mw_mean_freq_hz": 2.3986885710991785
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 21.768654551450357,
+            "mw_mean_freq_hz": 0.598354085392279
+          }
+        },
+        "demyelinated_swollen": {
+          "zero_prep_90": {
+            "r2star_s_inv": 28.621929647543457,
+            "mw_mean_freq_hz": 22.164382489445956
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 27.99280320623189,
+            "mw_mean_freq_hz": 17.994230791190475
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 24.30976586699271,
+            "mw_mean_freq_hz": 2.557870015244577
+          }
+        }
+      }
+    },
+    "markov_effective_medium": {
+      "th90": {
+        "healthy": {
+          "zero_prep_90": {
+            "r2star_s_inv": 48.341912075557126,
+            "mw_mean_freq_hz": 3.2901935267675637
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 48.06018627052975,
+            "mw_mean_freq_hz": 2.482841036998762
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 47.29574290646172,
+            "mw_mean_freq_hz": 0.22101023710554135
+          }
+        },
+        "demyelinated_thin": {
+          "zero_prep_90": {
+            "r2star_s_inv": 24.9613487165026,
+            "mw_mean_freq_hz": 1.9622740242640457
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 24.950057483974312,
+            "mw_mean_freq_hz": 1.837540132537813
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 24.850176810236068,
+            "mw_mean_freq_hz": 0.48417682828405895
+          }
+        },
+        "demyelinated_swollen": {
+          "zero_prep_90": {
+            "r2star_s_inv": 44.54633003234885,
+            "mw_mean_freq_hz": 18.209568741572728
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 43.377279873830076,
+            "mw_mean_freq_hz": 14.412643739502041
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 36.82984817662585,
+            "mw_mean_freq_hz": 0.8447634171568947
+          }
+        }
+      },
+      "th45": {
+        "healthy": {
+          "zero_prep_90": {
+            "r2star_s_inv": 28.42186463114106,
+            "mw_mean_freq_hz": 4.087092667183565
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 28.059168356170385,
+            "mw_mean_freq_hz": 3.0784345163847258
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 27.089871259953892,
+            "mw_mean_freq_hz": 0.3437758081572132
+          }
+        },
+        "demyelinated_thin": {
+          "zero_prep_90": {
+            "r2star_s_inv": 22.34367027143647,
+            "mw_mean_freq_hz": 2.244393571911833
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 22.332965067449567,
+            "mw_mean_freq_hz": 2.0996095024687955
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 22.243276598185208,
+            "mw_mean_freq_hz": 0.5610068988982496
+          }
+        },
+        "demyelinated_swollen": {
+          "zero_prep_90": {
+            "r2star_s_inv": 30.687100416269246,
+            "mw_mean_freq_hz": 20.790524281207617
+          },
+          "ihmt_cos_fid": {
+            "r2star_s_inv": 29.913488780320858,
+            "mw_mean_freq_hz": 16.40636750127126
+          },
+          "sdpi_mw_select": {
+            "r2star_s_inv": 25.24756792231192,
+            "mw_mean_freq_hz": 1.1770302703133713
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "taskGroups": [
+    {
+      "taskCount": 1,
+      "taskSpec": {
+        "runnables": [
+          {
+            "container": {
+              "imageUri": "__IMAGE_URI__",
+              "entrypoint": "/bin/bash",
+              "commands": [
+                "-c",
+                "set -euo pipefail; cd /app && python scripts/run_all.py --profile __PROFILE__ && mkdir -p /mnt/gcs/__RUN_PREFIX__/data /mnt/gcs/__RUN_PREFIX__/report && cp -r data/. /mnt/gcs/__RUN_PREFIX__/data/ && cp -r report/. /mnt/gcs/__RUN_PREFIX__/report/"
+              ]
+            }
+          }
+        ],
+        "environment": {
+          "variables": {
+            "MPLBACKEND": "Agg",
+            "PYTHONUNBUFFERED": "1",
+            "NUMBA_CACHE_DIR": "/tmp/numba_cache",
+            "NUMBA_NUM_THREADS": "__NUM_THREADS__",
+            "OMP_NUM_THREADS": "1",
+            "OPENBLAS_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1"
+          }
+        },
+        "computeResource": {
+          "cpuMilli": __CPU_MILLI__,
+          "memoryMib": __MEM_MIB__
+        },
+        "maxRetryCount": 2,
+        "volumes": [
+          {
+            "gcs": {
+              "remotePath": "__BUCKET__"
+            },
+            "mountPath": "/mnt/gcs"
+          }
+        ]
+      }
+    }
+  ],
+  "allocationPolicy": {
+    "instances": [
+      {
+        "policy": {
+          "machineType": "__MACHINE_TYPE__",
+          "provisioningModel": "SPOT"
+        }
+      }
+    ]
+  },
+  "logsPolicy": {
+    "destination": "CLOUD_LOGGING"
+  }
+}

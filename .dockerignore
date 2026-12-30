@@ -1,0 +1,10 @@
+.venv/
+data/
+report/
+.git/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.numba_cache/
+cloud_output/

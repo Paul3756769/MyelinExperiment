@@ -1,0 +1,14 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.numba_cache/
+*.nbc
+*.nbi
+
+# Large regenerable HDF5 trajectory/scratch caches & cloud download outputs
+data/**/_traj/
+data/**/_tmp/
+cloud_output/

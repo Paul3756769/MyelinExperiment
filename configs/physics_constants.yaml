@@ -1,0 +1,200 @@
+# Literature-Grounded Physical Constants for NMR Myelin Pulse Discovery
+# Every default constant includes value, unit, literature range, and citation.
+# Internal solver unit system: length = um, time = ms, angle/phase = rad,
+# angular frequency = rad/ms, B1 = uT, susceptibility = ppm (dimensionless * 1e-6).
+
+model_version: "1.0.0"
+
+field:
+  B0_T:
+    value: 7.0
+    unit: "T"
+    range: [1.5, 9.4]
+    citation: "Wharton & Bowtell (2012) PNAS 109:18559; Sati et al. (2013) NeuroImage 77:268 (7 T benchmark for susceptibility contrast)."
+  gamma_rad_s_T:
+    value: 267522187.44
+    unit: "rad/(s*T)"
+    range: [267522187.44, 267522187.44]
+    citation: "CODATA 2018 recommended proton gyromagnetic ratio (1H)."
+
+ultrastructure:
+  d_lipid_nm:
+    value: 4.5
+    unit: "nm"
+    range: [4.0, 5.0]
+    citation: "Kirschner et al. (1984) Myelin, Plenum; Lee et al. (2021) JMRI 53:360 (each lipid bilayer ~4.5 nm)."
+  d_cyt_nm:
+    value: 2.5
+    unit: "nm"
+    range: [2.0, 3.5]
+    citation: "Inouye & Kirschner (1988) Biophys J 53:235; Lee et al. (2021) JMRI 53:360 (cytoplasmic MDL water gap ~2-3 nm)."
+  d_ext_nm:
+    value: 4.0
+    unit: "nm"
+    range: [3.0, 4.5]
+    citation: "Inouye & Kirschner (1988) Biophys J 53:235; Lee et al. (2021) JMRI 53:360 (extracellular IPL water gap ~3.5-4.5 nm; repeat = 2*4.5 + 2.5 + 4.0 = 15.5 nm, 33-55% water per LoPachin et al. 1991)."
+  d_headgroup_hop_nm:
+    value: 2.6
+    unit: "nm"
+    range: [2.0, 3.5]
+    citation: "Yablonskiy & Sukstanskii (2015) PNAS 112:E4775; Sukstanskii & Yablonskiy (2014) MRM 71:1148 (effective headgroup/hydration layer thickness yielding f_hop ~0.45 in compact myelin)."
+
+susceptibility:
+  chi_iso_lipid_ppm:
+    value: -0.172
+    unit: "ppm"
+    range: [-0.206, -0.103]
+    citation: "Wharton & Bowtell (2012) PNAS 109:18559 & (2013) NeuroImage 83:1011 (bulk sheath chi_I = f_lip * chi_iso_lipid = -0.10 ppm for f_lip = 9.0/15.5 = 0.581; bulk range -0.06 to -0.12 ppm)."
+  chi_aniso_lipid_ppm:
+    value: -0.172
+    unit: "ppm"
+    range: [-0.210, -0.120]
+    citation: "Wharton & Bowtell (2012) PNAS 109:18559; Lounila et al. (1994) Phys Rev Lett 73:2472 (bulk sheath chi_A = -0.10 ppm; molecular anisotropy delta_chi = 1.5*|chi_A_lip| = 0.258 ppm vs 0.223 ppm isolated lipoproteins)."
+  chem_exchange_mw_ppm:
+    value: 0.02
+    unit: "ppm"
+    range: [0.01, 0.03]
+    citation: "Wharton & Bowtell (2012) PNAS 109:18559; Shmueli et al. (2011) MRM 65:1254 (non-susceptibility chemical exchange frequency offset E in myelin water)."
+
+diffusion:
+  D_intra_um2_ms:
+    value: 1.7
+    unit: "um^2/ms"
+    range: [1.4, 2.2]
+    citation: "Novikov et al. (2019) NMR Biomed 32:e3998; Jelescu et al. (2016) NMR Biomed 29:33 (in vivo human WM intra-axonal axial diffusivity)."
+  D_extra_um2_ms:
+    value: 2.0
+    unit: "um^2/ms"
+    range: [1.5, 2.5]
+    citation: "Novikov et al. (2019) NMR Biomed 32:e3998; Harkins et al. (2009) MRM 61:583 (extra-axonal intrinsic diffusivity)."
+  D_mw_parallel_um2_ms:
+    value: 0.60
+    unit: "um^2/ms"
+    range: [0.37, 0.80]
+    citation: "Avram et al. (2010) NeuroImage 53:132; Andrews et al. (2006) MRM 55:132; Fan et al. (2025) IEEE TMI (myelin water tangential/axial diffusivity)."
+  D_mw_perp_um2_ms:
+    value: 0.30
+    unit: "um^2/ms"
+    range: [0.10, 0.60]
+    citation: "Avram et al. (2010) NeuroImage 53:132; Peled et al. (1999) MRM 42:911 (myelin water radial diffusivity within water lamellae)."
+  P_bilayer_um_ms:
+    value: 0.010
+    unit: "um/ms"
+    range: [0.006, 0.030]
+    citation: "Harkins et al. (2009) MRM 61:583; Stanisz et al. (1997) MRM 37:103 (0.010 um/ms = 1.0e-3 cm/s per single lipid bilayer; across ~30 bilayers gives effective trans-sheath permeability ~3.3e-4 um/ms and MW residence time ~100-200 ms per Kalantari et al. 2011 MRM 66:1142)."
+
+relaxation:
+  T1_mw_ms:
+    value: 220.0
+    unit: "ms"
+    range: [150.0, 400.0]
+    citation: "Labadie et al. (2014) MRM 71:375; MacKay & Laule (2016) Brain Plast 2:71; Lee et al. (2021) JMRI 53:360 (short-T1 myelin water component)."
+  T1_intra_ms:
+    value: 1150.0
+    unit: "ms"
+    range: [900.0, 1300.0]
+    citation: "Rooney et al. (2007) MRM 57:308; Stueber et al. (2014) NeuroImage 93:95 (7 T WM intra-axonal T1)."
+  T1_extra_ms:
+    value: 1250.0
+    unit: "ms"
+    range: [1000.0, 1500.0]
+    citation: "Rooney et al. (2007) MRM 57:308; Labadie et al. (2014) MRM 71:375 (7 T WM extra-axonal T1)."
+  T2_mw_compact_ms:
+    value: 10.0
+    unit: "ms"
+    range: [8.0, 20.0]
+    citation: "Wharton & Bowtell (2012) PNAS 109:18559 (T2M = 8 ms at 7 T); MacKay & Laule (2016) Brain Plast 2:71 (10-20 ms at 3 T/7 T); surface-relaxation scaled by water gap width."
+  T2_mw_bulk_ms:
+    value: 60.0
+    unit: "ms"
+    range: [45.0, 80.0]
+    citation: "Bulk intracellular-like water limit used to calibrate surface relaxivity rho2 so compact mean gap 3.25 nm yields T2_mw = 10.0 ms."
+  T2_intra_ms:
+    value: 45.0
+    unit: "ms"
+    range: [35.0, 60.0]
+    citation: "Wharton & Bowtell (2012) PNAS 109:18559; Deoni et al. (2013) MRM 70:147 (7 T intra-axonal T2)."
+  T2_extra_ms:
+    value: 50.0
+    unit: "ms"
+    range: [40.0, 70.0]
+    citation: "Wharton & Bowtell (2012) PNAS 109:18559; Deoni et al. (2013) MRM 70:147 (7 T extra-axonal T2)."
+
+lipid_mt_ihmt:
+  T2b_us:
+    value: 11.5
+    unit: "us"
+    range: [9.0, 15.0]
+    citation: "Morrison & Henkelman (1995) MRM 33:475; Sled & Pike (2001) MRM 46:923; Varma et al. (2015) JMR 260:67 (semi-solid myelin super-Lorentzian T2b)."
+  omega_loc_hz:
+    value: 6500.0
+    unit: "Hz"
+    range: [5000.0, 8000.0]
+    citation: "Varma et al. (2015) JMR 260:67; Provotorov (1962) Sov Phys JETP 14:1126 (local dipolar field frequency D = 2*pi*omega_loc)."
+  T1b_ms:
+    value: 1000.0
+    unit: "ms"
+    range: [500.0, 1500.0]
+    citation: "Varma et al. (2015) JMR 260:67; Sled & Pike (2001) MRM 46:923 (semi-solid longitudinal relaxation convention R1b = 1 s^-1)."
+  T1D_compact_ms:
+    value: 6.5
+    unit: "ms"
+    range: [5.0, 10.0]
+    citation: "Varma et al. (2015) JMR 260:67 & (2017) MRM 78:1362 (long dipolar order relaxation time in compact myelin)."
+  T1D_swollen_ms:
+    value: 2.2
+    unit: "ms"
+    range: [1.5, 4.0]
+    citation: "Girard et al. (2015) MRM 73:2111; Varma et al. (2017) MRM 78:1362 (reduced dipolar order lifetime in loosened/disrupted lipid lamellae)."
+  T1D_nonmyelin_ms:
+    value: 0.5
+    unit: "ms"
+    range: [0.2, 1.0]
+    citation: "Varma et al. (2015) JMR 260:67 & (2017) MRM 78:1362 (short-T1D non-myelin macromolecular pool)."
+  R_ex_mw_s:
+    value: 65.0
+    unit: "1/s"
+    range: [30.0, 120.0]
+    citation: "Manning et al. (2017) JMR 274:125; Harkins et al. (2012) MRM 67:1750 (fast myelin-water to lipid-bilayer proton exchange; scales as d_gap_compact/d_gap)."
+  R_ex_ae_s:
+    value: 5.0
+    unit: "1/s"
+    range: [2.0, 15.0]
+    citation: "Sled & Pike (2001) MRM 46:923; Manning et al. (2017) JMR 274:125 (surface exchange rate for intra/extra-axonal water with sheath boundary)."
+  lipid_proton_density_ratio:
+    value: 0.85
+    unit: "dimensionless"
+    range: [0.70, 1.00]
+    citation: "Wilhelm et al. (2012) PNAS 109:9605; Sled & Pike (2001) MRM 46:923 (semi-solid proton density relative to water; gives bulk f_b ~ 0.14-0.18 in healthy WM)."
+
+hardware_constraints:
+  B1_max_uT:
+    value: 20.0
+    unit: "uT"
+    range: [12.0, 25.0]
+    citation: "Collins & Liu (2018) eMagRes 7:43; Du et al. (2014) MRM 71:114 (clinical/research 7 T head coil peak B1+ limit)."
+  B1_rms_max_uT:
+    value: 3.0
+    unit: "uT"
+    range: [2.0, 4.0]
+    citation: "IEC 60601-2-33 head SAR <= 3.2 W/kg (6-min avg) & Varma et al. (2017) MRM 78:1362 (conservative 7 T B1rms cap over TR_ref = 500 ms -> E_rf_max = 4.5 uT^2*s)."
+  TR_ref_ms:
+    value: 500.0
+    unit: "ms"
+    range: [200.0, 1000.0]
+    citation: "Reference repetition time for SAR/energy budget normalization (E_rf_max = B1_rms_max^2 * TR_ref = 4.5 uT^2*s)."
+  T_rf_max_ms:
+    value: 100.0
+    unit: "ms"
+    range: [50.0, 250.0]
+    citation: "Varma et al. (2017) MRM 78:1362; Lee et al. (2021) JMRI 53:360 (maximum single-shot preparation + excitation duration)."
+  t_dead_us:
+    value: 50.0
+    unit: "us"
+    range: [10.0, 100.0]
+    citation: "Du et al. (2014) MRM 71:114; Horch et al. (2012) MRM 68:1430 (RF coil T/R switching receiver dead time)."
+  dt_rf_min_us:
+    value: 10.0
+    unit: "us"
+    range: [4.0, 20.0]
+    citation: "Standard RF waveform generator dwell time floor on research 3 T / 7 T scanners."

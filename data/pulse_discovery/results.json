@@ -1,0 +1,503 @@
+{
+  "profile": "local_test",
+  "primary_ansatz": "bilayer_resolved",
+  "secondary_ansatz": "homogenized_sheath_mc",
+  "tertiary_ansatz": "markov_effective_medium",
+  "theta_deg": 90.0,
+  "eps_snr": 5.697565785364116,
+  "elapsed_s": 246.10717272700003,
+  "peak_rss_mb": 472.828125,
+  "hardware_caps": {
+    "B1_max_uT": 20.0,
+    "B1_rms_max_uT": 3.0,
+    "TR_ref_ms": 500.0,
+    "E_rf_max_uT2_s": 4.5,
+    "T_rf_max_ms": 100.0,
+    "t_dead_us": 50.0,
+    "dt_rf_min_us": 10.0
+  },
+  "geometry_summaries": {
+    "healthy": {
+      "name": "healthy",
+      "box_xy_um": [
+        4.9,
+        4.9
+      ],
+      "theta_deg": 90.0,
+      "n_axons": 4,
+      "mean_g_ratio": 0.7206236118230072,
+      "mean_n_lipid_bilayers": 31.0,
+      "mean_gap_nm": 3.224859833035558,
+      "min_clearance_um": 0.5846666146158692,
+      "f_intra_total": 0.19617471715710688,
+      "f_mw_total": 0.07420306204947523,
+      "f_extra_total": 0.6226582528459036,
+      "f_lipid_total": 0.10696396794751427,
+      "f_water_total": 0.8930360320524857,
+      "f_intra_water": 0.21967167070093907,
+      "f_mw_water": 0.08309078176715064,
+      "f_extra_water": 0.6972375475319104,
+      "MWF": 0.08309078176715064,
+      "bound_to_water_vol_ratio": 0.1197756463439403,
+      "scenario_meta": {
+        "scenario": "healthy",
+        "description": "Compact healthy myelin sheath (g ~ 0.72)",
+        "d_lipid_nm": 4.5,
+        "d_cyt_nm": 2.5,
+        "d_ext_nm": 4.0,
+        "T1D_myelin_ms": 6.5
+      }
+    },
+    "demyelinated_thin": {
+      "name": "demyelinated_thin",
+      "box_xy_um": [
+        4.9,
+        4.9
+      ],
+      "theta_deg": 90.0,
+      "n_axons": 4,
+      "mean_g_ratio": 0.882478385926436,
+      "mean_n_lipid_bilayers": 11.0,
+      "mean_gap_nm": 3.1742424242423968,
+      "min_clearance_um": 0.910166614615866,
+      "f_intra_total": 0.19617471715710688,
+      "f_mw_total": 0.021795251540509493,
+      "f_extra_total": 0.7480800262607772,
+      "f_lipid_total": 0.03395000504160651,
+      "f_water_total": 0.9660499949583936,
+      "f_intra_water": 0.20306890759370674,
+      "f_mw_water": 0.02256120454868196,
+      "f_extra_water": 0.7743698878576113,
+      "MWF": 0.02256120454868196,
+      "bound_to_water_vol_ratio": 0.03514311393694349,
+      "scenario_meta": {
+        "scenario": "demyelinated_thin",
+        "description": "Thinned myelin sheath with fewer compact bilayers (g ~ 0.88)",
+        "d_lipid_nm": 4.5,
+        "d_cyt_nm": 2.5,
+        "d_ext_nm": 4.0,
+        "T1D_myelin_ms": 6.5
+      }
+    },
+    "demyelinated_swollen": {
+      "name": "demyelinated_swollen",
+      "box_xy_um": [
+        4.9,
+        4.9
+      ],
+      "theta_deg": 90.0,
+      "n_axons": 4,
+      "mean_g_ratio": 0.6393900541505386,
+      "mean_n_lipid_bilayers": 25.0,
+      "mean_gap_nm": 9.655424430641803,
+      "min_clearance_um": 0.3426666146158679,
+      "f_intra_total": 0.19617471715710688,
+      "f_mw_total": 0.19128759898375955,
+      "f_extra_total": 0.5197167708856515,
+      "f_lipid_total": 0.09282091297348205,
+      "f_water_total": 0.9071790870265178,
+      "f_intra_water": 0.2162469571472523,
+      "f_mw_water": 0.210859797937745,
+      "f_extra_water": 0.5728932449150027,
+      "MWF": 0.210859797937745,
+      "bound_to_water_vol_ratio": 0.1023181798400174,
+      "scenario_meta": {
+        "scenario": "demyelinated_swollen",
+        "description": "Loosened/swollen inter-lamellar water gaps (3x gap widening, 80% bilayers)",
+        "d_lipid_nm": 4.5,
+        "d_cyt_nm": 7.5,
+        "d_ext_nm": 12.0,
+        "T1D_myelin_ms": 2.2
+      }
+    }
+  },
+  "baseline": {
+    "name": "zero_prep_90",
+    "description": "Free-induction baseline: hard 90\u00b0 excitation pulse at B1_max with no preparation.",
+    "hardware": {
+      "peak_b1_uT": 20.0,
+      "energy_uT2_s": 0.11743297569643232,
+      "b1_rms_uT": 0.48462970543794015,
+      "duration_ms": 0.2935824392410808,
+      "min_dt_rf_us": 14.67912196205404,
+      "t_dead_us": 50.0,
+      "peak_util_frac": 1.0,
+      "energy_util_frac": 0.026096216821429406,
+      "dur_util_frac": 0.002935824392410808
+    },
+    "metrics": {
+      "J_composite": 0.15730780598230915,
+      "C_spec_thin": 0.20869056630344412,
+      "C_spec_swollen": 0.11526736571956235,
+      "C_shape_thin": 0.15825661562814153,
+      "C_shape_swollen": 0.11467684712466227,
+      "C_amp_thin": 0.2166378166817261,
+      "C_amp_swollen": 0.02993036988677502,
+      "snr_norm_healthy": 1.0
+    },
+    "J_swap": 0.13810433425452381,
+    "J_conv": 0.15547837197781536,
+    "J_cross2": 0.17547634361201758,
+    "J_cross3": 0.2680160951295196
+  },
+  "two_shot_ref": {
+    "name": "ihmt_two_shot_ref (single - dual difference)",
+    "description": "Explicit two-shot reference subtracting dual-offset ihMT from power-matched single-offset MT.",
+    "hardware_per_shot": {
+      "peak_b1_uT": 20.0,
+      "energy_uT2_s": 1.1299329756964325,
+      "b1_rms_uT": 1.5032850532726203,
+      "duration_ms": 40.79358243924108,
+      "min_dt_rf_us": 14.67912196205404,
+      "t_dead_us": 50.0,
+      "peak_util_frac": 1.0,
+      "energy_util_frac": 0.25109621682142946,
+      "dur_util_frac": 0.4079358243924108
+    },
+    "metrics": {
+      "J_composite": 0.23886656539098244,
+      "C_spec_thin": 0.20262088780114915,
+      "C_spec_swollen": 0.28316683800077863,
+      "C_shape_thin": 0.1980116392438263,
+      "C_shape_swollen": 0.17134834672642718,
+      "C_amp_thin": 0.2822256936726897,
+      "C_amp_swollen": 0.6774273261635446,
+      "snr_norm_healthy": 0.03145300154656296
+    },
+    "gain_over_baseline": 1.5184660665717085
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "tag": "cand1_sdpi_mw_select",
+      "name": "sdpi_mw_select",
+      "family": "sdpi_mw_select",
+      "description": "Partial inversion + crusher + recovery delay nulling long-T1 AEW while preserving fast-recovering short-T1 myelin water.",
+      "params": {
+        "prep_flip_deg": 96.83386659649841,
+        "tau_rec_ms": 92.0,
+        "read_flip_deg": 90.0,
+        "ex_offset_hz": 19.558646087180023,
+        "ex_dur_ms": 5.432753586754188
+      },
+      "hardware": {
+        "peak_b1_uT": 20.0,
+        "energy_uT2_s": 0.13748320003263204,
+        "b1_rms_uT": 0.5243723868256833,
+        "duration_ms": 97.74862828404913,
+        "min_dt_rf_us": 14.35794078613405,
+        "t_dead_us": 50.0,
+        "peak_util_frac": 1.0,
+        "energy_util_frac": 0.030551822229473787,
+        "dur_util_frac": 0.9774862828404913
+      },
+      "metrics": {
+        "J_composite": 0.4043724050539569,
+        "C_spec_thin": 0.2492061504620496,
+        "C_spec_swollen": 0.5940200495551768,
+        "C_shape_thin": 0.38114279265443196,
+        "C_shape_swollen": 1.3180898379801393,
+        "C_amp_thin": 0.4027908327909894,
+        "C_amp_swollen": 0.19311984801120133,
+        "snr_norm_healthy": 0.02087640526972571
+      },
+      "gain_over_baseline": 2.5705806684471377,
+      "gates": {
+        "seed_swap": {
+          "J_val": 0.385615748140457,
+          "J_baseline": 0.13810433425452381,
+          "rel_change": 0.046384611509277196,
+          "passed": true
+        },
+        "convergence_2x_dt2": {
+          "J_val": 0.39303822749528466,
+          "J_baseline": 0.15547837197781536,
+          "rel_change": 0.028029057910516568,
+          "passed": true
+        },
+        "cross_ansatz_homogenized": {
+          "J_val": 0.3767145166536845,
+          "J_baseline": 0.17547634361201758,
+          "gain_over_baseline": 2.146810840135861,
+          "passed": true
+        },
+        "cross_ansatz_markov_ref": {
+          "J_val": 0.46334700194725265,
+          "J_baseline": 0.2680160951295196,
+          "gain_over_baseline": 1.7288028979130479
+        },
+        "all_required_passed": true
+      }
+    },
+    {
+      "rank": 2,
+      "tag": "cand2_hybrid_ihmt_sdpi",
+      "name": "hybrid_ihmt_sdpi",
+      "family": "hybrid_ihmt_sdpi",
+      "description": "Combined partial-inversion AEW-suppression with dual-offset ihMT saturation targeting both short-T1 MW and long-T1D lipid bilayers.",
+      "params": {
+        "prep_flip_deg": 97.48981475830078,
+        "tau_pre_ms": 15.352334976196289,
+        "n_pulses": 15,
+        "t_pulse_ms": 1.8849950408935574,
+        "t_gap_ms": 1.036672592163086,
+        "b1_peak_uT": 17.77222728729248,
+        "offset_khz": 4.531542778015137,
+        "tau_post_ms": 29.119709014892578,
+        "ex_offset_hz": 0.0,
+        "ex_dur_ms": 0.3
+      },
+      "hardware": {
+        "peak_b1_uT": 20.0,
+        "energy_uT2_s": 1.9191434007295214,
+        "b1_rms_uT": 1.9591546139748752,
+        "duration_ms": 87.87198275199322,
+        "min_dt_rf_us": 14.455200817122758,
+        "t_dead_us": 50.0,
+        "peak_util_frac": 1.0,
+        "energy_util_frac": 0.426476311273227,
+        "dur_util_frac": 0.8787198275199322
+      },
+      "metrics": {
+        "J_composite": 0.36762225092127127,
+        "C_spec_thin": 0.2958018432662214,
+        "C_spec_swollen": 0.4554027491663322,
+        "C_shape_thin": 0.12111867997278834,
+        "C_shape_swollen": 1.0596315053314547,
+        "C_amp_thin": 0.4932538430188928,
+        "C_amp_swollen": 0.5189576985291345,
+        "snr_norm_healthy": 0.027432065861206244
+      },
+      "gain_over_baseline": 2.336961275542894,
+      "gates": {
+        "seed_swap": {
+          "J_val": 0.34996373755680565,
+          "J_baseline": 0.13810433425452381,
+          "rel_change": 0.04803439759212861,
+          "passed": true
+        },
+        "convergence_2x_dt2": {
+          "J_val": 0.3676648847538821,
+          "J_baseline": 0.15547837197781536,
+          "rel_change": 0.00011597185019129344,
+          "passed": true
+        },
+        "cross_ansatz_homogenized": {
+          "J_val": 0.34524618342487723,
+          "J_baseline": 0.17547634361201758,
+          "gain_over_baseline": 1.9674799253181663,
+          "passed": true
+        },
+        "cross_ansatz_markov_ref": {
+          "J_val": 0.41688909744350217,
+          "J_baseline": 0.2680160951295196,
+          "gain_over_baseline": 1.5554629181581023
+        },
+        "all_required_passed": true
+      }
+    },
+    {
+      "rank": 3,
+      "tag": "cand3_spinlock_suscept_fid",
+      "name": "spinlock_suscept_fid",
+      "family": "spinlock_suscept_fid",
+      "description": "Tip-down + off-resonance spin-lock/T1rho preparation exploiting susceptibility shift and fast MW relaxation dispersion.",
+      "params": {
+        "sl_dur_ms": 34.6268430408644,
+        "sl_b1_uT": 2.1170857227756414,
+        "sl_offset_hz": 16.416665270745177,
+        "read_flip_deg": 90.0
+      },
+      "hardware": {
+        "peak_b1_uT": 20.0,
+        "energy_uT2_s": 0.38704189785427234,
+        "b1_rms_uT": 0.8798203201270954,
+        "duration_ms": 35.214007919346564,
+        "min_dt_rf_us": 14.67912196205404,
+        "t_dead_us": 50.0,
+        "peak_util_frac": 1.0,
+        "energy_util_frac": 0.08600931063428274,
+        "dur_util_frac": 0.3521400791934656
+      },
+      "metrics": {
+        "J_composite": 0.21134108334856982,
+        "C_spec_thin": 0.23974736949783915,
+        "C_spec_swollen": 0.1880995764991676,
+        "C_shape_thin": 0.3723919785248478,
+        "C_shape_swollen": 0.14390010862659222,
+        "C_amp_thin": 0.21741494490798158,
+        "C_amp_swollen": 0.30289498199313863,
+        "snr_norm_healthy": 0.03006266374660081
+      },
+      "gain_over_baseline": 1.3434875785651557,
+      "gates": {
+        "seed_swap": {
+          "J_val": 0.1774374947373658,
+          "J_baseline": 0.13810433425452381,
+          "rel_change": 0.1604211924819465,
+          "passed": false
+        },
+        "convergence_2x_dt2": {
+          "J_val": 0.2154933445654723,
+          "J_baseline": 0.15547837197781536,
+          "rel_change": 0.019647203237120082,
+          "passed": true
+        },
+        "cross_ansatz_homogenized": {
+          "J_val": 0.2255214244749375,
+          "J_baseline": 0.17547634361201758,
+          "gain_over_baseline": 1.2851955986361945,
+          "passed": true
+        },
+        "cross_ansatz_markov_ref": {
+          "J_val": 0.300849986984108,
+          "J_baseline": 0.2680160951295196,
+          "gain_over_baseline": 1.1225071644996591
+        },
+        "all_required_passed": false
+      }
+    },
+    {
+      "rank": 4,
+      "tag": "cand4_ihmt_cos_fid",
+      "name": "ihmt_cos_fid (dual_cos)",
+      "family": "ihmt_cos_fid",
+      "description": "Low-duty-cycle dual-offset cosine-modulated ihMT burst exploiting long lipid dipolar order T1D.",
+      "params": {
+        "n_pulses": 24,
+        "t_pulse_ms": 2.356916256899419,
+        "t_gap_ms": 1.8589417630736313,
+        "b1_peak_uT": 16.41845053144916,
+        "offset_khz": 3.6286381251789943,
+        "dual_mode": "dual_cos",
+        "ex_offset_hz": 0.0,
+        "ex_dur_ms": 0.3
+      },
+      "hardware": {
+        "peak_b1_uT": 20.0,
+        "energy_uT2_s": 2.976477238924567,
+        "b1_rms_uT": 2.4398677172849217,
+        "duration_ms": 99.61523315552066,
+        "min_dt_rf_us": 14.67912196205404,
+        "t_dead_us": 50.0,
+        "peak_util_frac": 1.0,
+        "energy_util_frac": 0.6614393864276815,
+        "dur_util_frac": 0.9961523315552065
+      },
+      "metrics": {
+        "J_composite": 0.2091087333936713,
+        "C_spec_thin": 0.3339783543276812,
+        "C_spec_swollen": 0.10694267990220868,
+        "C_shape_thin": 0.14845935469243107,
+        "C_shape_swollen": 0.1043547162025456,
+        "C_amp_thin": 0.3765006389559815,
+        "C_amp_swollen": 0.03856054551042139,
+        "snr_norm_healthy": 0.6779616450588689
+      },
+      "gain_over_baseline": 1.3292966111115154,
+      "gates": {
+        "seed_swap": {
+          "J_val": 0.1941374146729343,
+          "J_baseline": 0.13810433425452381,
+          "rel_change": 0.07159585579121545,
+          "passed": true
+        },
+        "convergence_2x_dt2": {
+          "J_val": 0.21002961420504948,
+          "J_baseline": 0.15547837197781536,
+          "rel_change": 0.004403837163723371,
+          "passed": true
+        },
+        "cross_ansatz_homogenized": {
+          "J_val": 0.22372739621455084,
+          "J_baseline": 0.17547634361201758,
+          "gain_over_baseline": 1.2749718372820527,
+          "passed": true
+        },
+        "cross_ansatz_markov_ref": {
+          "J_val": 0.2989110935020887,
+          "J_baseline": 0.2680160951295196,
+          "gain_over_baseline": 1.1152729217909059
+        },
+        "all_required_passed": true
+      }
+    },
+    {
+      "rank": 5,
+      "tag": "cand5_opt_control_composite",
+      "name": "opt_control_composite",
+      "family": "opt_control_composite",
+      "description": "Free-form multi-segment amplitude/frequency-modulated composite waveform optimized directly against hardware caps.",
+      "params": {
+        "amp_vec": [
+          14.139999999999993,
+          16.160000000000004,
+          14.139999999999993,
+          16.160000000000004,
+          14.139999999999993,
+          16.160000000000004
+        ],
+        "freq_hz_vec": [
+          5555.0,
+          -5555.0,
+          5555.0,
+          -5555.0,
+          5555.0,
+          -5555.0
+        ],
+        "seg_dur_ms": 2.5250000000000004,
+        "delay_ms": 55.54999999999998,
+        "prep_flip_deg": 108.0,
+        "read_flip_deg": 90.0
+      },
+      "hardware": {
+        "peak_b1_uT": 20.0,
+        "energy_uT2_s": 3.751072936532151,
+        "b1_rms_uT": 2.7390045405337142,
+        "duration_ms": 71.34588136633036,
+        "min_dt_rf_us": 14.679121962054039,
+        "t_dead_us": 50.0,
+        "peak_util_frac": 1.0,
+        "energy_util_frac": 0.8335717636738114,
+        "dur_util_frac": 0.7134588136633035
+      },
+      "metrics": {
+        "J_composite": 0.19341799536022258,
+        "C_spec_thin": 0.24026121561035843,
+        "C_spec_swollen": 0.15509172424647508,
+        "C_shape_thin": 0.14164351571951375,
+        "C_shape_swollen": 0.04698758148412174,
+        "C_amp_thin": 0.26797297475686105,
+        "C_amp_swollen": 0.14206479496359822,
+        "snr_norm_healthy": 0.17767004602679237
+      },
+      "gain_over_baseline": 1.2295511602391453,
+      "gates": {
+        "seed_swap": {
+          "J_val": 0.18265027781425333,
+          "J_baseline": 0.13810433425452381,
+          "rel_change": 0.055670712158480413,
+          "passed": true
+        },
+        "convergence_2x_dt2": {
+          "J_val": 0.191077409436541,
+          "J_baseline": 0.15547837197781536,
+          "rel_change": 0.012101179723853842,
+          "passed": true
+        },
+        "cross_ansatz_homogenized": {
+          "J_val": 0.19866965187711103,
+          "J_baseline": 0.17547634361201758,
+          "gain_over_baseline": 1.1321734188647925,
+          "passed": false
+        },
+        "cross_ansatz_markov_ref": {
+          "J_val": 0.29306201436357543,
+          "J_baseline": 0.2680160951295196,
+          "gain_over_baseline": 1.0934493102809826
+        },
+        "all_required_passed": false
+      }
+    }
+  ]
+}

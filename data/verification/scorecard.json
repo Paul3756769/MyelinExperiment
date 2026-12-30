@@ -1,0 +1,154 @@
+{
+  "profile": "local_test",
+  "all_passed": true,
+  "n_passed": 18,
+  "n_total": 18,
+  "elapsed_s": 45.1874373820001,
+  "peak_ram_mb": 254.3671875,
+  "checks": [
+    {
+      "module": "fields",
+      "test": "Hollow cylinder analytical match (theta=90 deg)",
+      "metric": "max_rel_error",
+      "value": 3.0182321955954815e-16,
+      "threshold": "< 1e-6",
+      "passed": true
+    },
+    {
+      "module": "fields",
+      "test": "Hollow cylinder parallel field (theta=0 deg == 0)",
+      "metric": "max_abs_ppm",
+      "value": 0.0,
+      "threshold": "< 1e-9 ppm",
+      "passed": true
+    },
+    {
+      "module": "fields",
+      "test": "Orientation sin^2(theta) scaling (intra & extra)",
+      "metric": "min_R2",
+      "value": 1.0,
+      "threshold": "> 0.999999",
+      "passed": true
+    },
+    {
+      "module": "fields",
+      "test": "Periodic far-field table vs direct sum (R_cut=20)",
+      "metric": "max_rel_error",
+      "value": 5.19106066721033e-05,
+      "threshold": "< 1e-3",
+      "passed": true
+    },
+    {
+      "module": "diffusion",
+      "test": "Free 3D diffusion MSD = 6Dt",
+      "metric": "rel_error_at_10ms",
+      "value": 0.027793661897382787,
+      "threshold": "< 0.05",
+      "passed": true
+    },
+    {
+      "module": "diffusion",
+      "test": "Restricted impermeable cylinder radial MSD plateau = R^2",
+      "metric": "rel_error_plateau",
+      "value": 0.014972127974033356,
+      "threshold": "< 0.05",
+      "passed": true
+    },
+    {
+      "module": "diffusion",
+      "test": "Detailed balance equilibrium partitioning (unequal D)",
+      "metric": "max_abs_fraction_error",
+      "value": 0.011338337367605728,
+      "threshold": "< 0.025",
+      "passed": true
+    },
+    {
+      "module": "diffusion",
+      "test": "Zero multi-shell bilayer tunneling (Ansatz 1)",
+      "metric": "multi_shell_jumps",
+      "value": 0,
+      "threshold": "== 0",
+      "passed": true
+    },
+    {
+      "module": "diffusion",
+      "test": "Micro ray-bounce (dt=1 ns) vs Gillespie escape rate",
+      "metric": "rel_error",
+      "value": 0.007339808290615713,
+      "threshold": "< 0.08",
+      "passed": true
+    },
+    {
+      "module": "fid",
+      "test": "Single-spin resonance offset peak (+25 Hz)",
+      "metric": "abs_error_Hz",
+      "value": 0.5859375,
+      "threshold": "< 1.5 Hz",
+      "passed": true
+    },
+    {
+      "module": "fid",
+      "test": "Single-spin T2 free decay vs |FID(0)|*exp(-t/T2)",
+      "metric": "max_abs_error",
+      "value": 1.27675647831893e-15,
+      "threshold": "< 1e-4",
+      "passed": true
+    },
+    {
+      "module": "fid",
+      "test": "Exact lossless 90/180 deg Rodrigues rotations",
+      "metric": "max_abs_error",
+      "value": 1.942890293094024e-16,
+      "threshold": "< 1e-12",
+      "passed": true
+    },
+    {
+      "module": "fid",
+      "test": "T1 inversion recovery (180-TI-90, TI=250 ms)",
+      "metric": "abs_error",
+      "value": 0.0005402913170590162,
+      "threshold": "< 5e-3",
+      "passed": true
+    },
+    {
+      "module": "fid",
+      "test": "Provotorov ihMT specificity (compact T1D=6.5 ms >> non-myelin 0.5 ms)",
+      "metric": "ihMT_ratio_myelin_vs_non",
+      "value": 6.052839075546564,
+      "threshold": "> 3.0x",
+      "passed": true
+    },
+    {
+      "module": "fid",
+      "test": "Proton-density normalization invariance (1.5x water scaling)",
+      "metric": "max_abs_diff",
+      "value": 0.0,
+      "threshold": "< 1e-12",
+      "passed": true
+    },
+    {
+      "module": "fid",
+      "test": "Hardware cap validator rejects illegal high-SAR/high-B1 pulse",
+      "metric": "n_violations",
+      "value": 3,
+      "threshold": ">= 2 violations & rejected",
+      "passed": true
+    },
+    {
+      "module": "dry_run",
+      "test": "Orientation-dependent broadening R2*(90 deg) > R2*(0 deg)",
+      "metric": "R2star_diff_s-1",
+      "value": 7.919066383877567,
+      "threshold": "> 0 s^-1",
+      "passed": true
+    },
+    {
+      "module": "dry_run",
+      "test": "Qualitative spectral separation (healthy vs thin & swollen)",
+      "metric": "min_rel_spec_diff",
+      "value": 0.04910815220933758,
+      "threshold": "> 0.04 (and max > 0.10)",
+      "passed": true
+    }
+  ]
+}
